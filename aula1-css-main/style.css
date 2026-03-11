@@ -1,0 +1,57 @@
+/* remove margens padrão do navegador */
+body{
+    margin:0;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: indigo;
+    color: aquamarine;
+    text-align: center;
+}
+/*cabeçalho do site*/
+header{
+    background-color: rgb(10, 137, 179);
+    padding: 20px;
+    text-align: center;
+}
+/* menu*/
+nav a{
+    color: rgb(1, 45, 72);
+    text-decoration: none;
+    margin: 20px;
+    font-weight: bold;
+}
+/*efeito quando passa o mouse*/
+nav a:hover{
+    color: darkblue;
+}
+/*area principal*/
+main{
+    padding: 100px;
+}
+/* caixa de cada jogo*/
+.game{
+    background-color: mediumspringgreen;
+    padding: 10px;
+    margin-bottom: 50px;
+    border-radius: 30px;
+}
+/*titulo do jogo*/
+.game h2{
+    color:darkblue
+}
+/*BOTÃO*/
+button{
+    background-color:rgb(2, 183, 255);
+    padding:10px 15px;
+    cursor:pointer;
+    border-radius: 20px;
+}
+/*botão efeito*/
+button:hover{
+    background-color:springgreen;
+}
+/*rodapé*/
+footer{
+    background-color: aqua;
+    text-align: center;
+    padding: 10px;
+}
